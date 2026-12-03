@@ -22,4 +22,4 @@ rustflags = ["-Zthreads=8"]
 rustflags = ["-Zthreads=8", "-Clink-arg=-fuse-ld=mold"]
 
 [unstable]
-no-embed-metadata = true
+embed-metadata = false
