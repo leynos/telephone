@@ -53,12 +53,13 @@ the consequences.
 
 ### Cranelift
 
-Exception: Cranelift is not the development-profile backend. The estate adopts
-it only where the full suite passes under it, and that is not shown here on the
-pinned `nightly-2025-09-16` (measured 2026-10-02): the crate has no tests to
-measure it with (a build alone proves nothing about miscompilation or
-unwinding). Revisit on the next toolchain bump: measure the whole suite under
-the backend, with CI's environment, and adopt it if every test passes.
+Exception: Cranelift is not the development-profile backend, and the estate has
+set it aside until the review of May 2027 (concordat ADR-0004). The crate has
+no tests to measure it with (a build alone proves nothing about miscompilation
+or unwinding). It was last examined on `nightly-2025-09-16` (measured
+2026-10-02). The pin is now `nightly-2026-12-02`, and the backend has not been
+measured on it. At the review, measure the whole suite under the backend, with
+CI's environment, and adopt it if every test passes.
 
 ## CodeScene coverage and the CV-005 contract
 
